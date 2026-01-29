@@ -137,18 +137,18 @@ function Navbar() {
   return (
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="container">
-        <a href="#" className="logo">
+        <button onClick={() => scrollTo('hero')} className="logo">
           <img src={logoImg} alt="AmpZun" className="logo-image" />
           <span className="logo-text">AmpZun</span>
-        </a>
+        </button>
         
         <ul className={`nav-links ${menuOpen ? 'active' : ''}`}>
-          <li><a onClick={() => scrollTo('products')}>Products</a></li>
-          <li><a onClick={() => scrollTo('why-us')}>Why Us</a></li>
-          <li><a onClick={() => scrollTo('contact')}>Contact</a></li>
+          <li><button onClick={() => scrollTo('products')}>Products</button></li>
+          <li><button onClick={() => scrollTo('why-us')}>Why Us</button></li>
+          <li><button onClick={() => scrollTo('contact')}>Contact</button></li>
         </ul>
         
-        <a onClick={() => scrollTo('contact')} className="nav-cta">Get Quote</a>
+        <button onClick={() => scrollTo('contact')} className="nav-cta">Get Quote</button>
         <button className="mobile-menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
           <span></span>
           <span></span>
@@ -173,7 +173,7 @@ function Hero() {
     <section className="hero">
       <div className="container">
         <div className="hero-content">
-          <h2 className="hero-company-name">AmpZun Solar</h2>
+          <h2 className="hero-company-name">AmpZun Solar Solutions</h2>
           {/* <span className="hero-badge">Sustainable Energy Solutions</span> */}
           <h1>Let the sun work for you <span className="gradient-text">☀️</span></h1>
           <p>Premium solar panels, battery systems, UPS solutions, and water management products. Transform your home or business with reliable, eco-friendly power solutions.</p>
@@ -387,10 +387,10 @@ function Footer() {
       <div className="container">
         <div className="footer-content">
           <div className="footer-brand">
-            <a href="#" className="logo">
+            <div className="logo">
               <span className="logo-icon">☀️</span>
               <span className="gradient-text">AmpZun</span>
-            </a>
+            </div>
             <p>Powering sustainable futures with premium energy solutions for homes and businesses.</p>
             <div className="social-links">
               <a href="https://www.instagram.com/ampzun_solar?igsh=MXZkaWRkeDE3ZmJ2cQ==" target="_blank" rel="noopener noreferrer" className="social-link instagram-link" title="Follow us on Instagram">
@@ -404,30 +404,30 @@ function Footer() {
           <div className="footer-column">
             <h4>Products</h4>
             <ul>
-              <li><a onClick={() => scrollTo('products')}>Solar Panels</a></li>
-              <li><a onClick={() => scrollTo('products')}>UPS Systems</a></li>
-              <li><a onClick={() => scrollTo('products')}>Li-Ion Batteries</a></li>
-              <li><a onClick={() => scrollTo('products')}>Lead Acid Batteries</a></li>
+              <li><button onClick={() => scrollTo('products')}>Solar Panels</button></li>
+              <li><button onClick={() => scrollTo('products')}>UPS Systems</button></li>
+              <li><button onClick={() => scrollTo('products')}>Li-Ion Batteries</button></li>
+              <li><button onClick={() => scrollTo('products')}>Lead Acid Batteries</button></li>
             </ul>
           </div>
           
           <div className="footer-column">
             <h4>Services</h4>
             <ul>
-              <li><a onClick={() => scrollTo('contact')}>Installation</a></li>
-              <li><a onClick={() => scrollTo('contact')}>Maintenance</a></li>
-              <li><a onClick={() => scrollTo('contact')}>Consultation</a></li>
-              <li><a onClick={() => scrollTo('contact')}>Support</a></li>
+              <li><button onClick={() => scrollTo('contact')}>Installation</button></li>
+              <li><button onClick={() => scrollTo('contact')}>Maintenance</button></li>
+              <li><button onClick={() => scrollTo('contact')}>Consultation</button></li>
+              <li><button onClick={() => scrollTo('contact')}>Support</button></li>
             </ul>
           </div>
           
           <div className="footer-column">
             <h4>Company</h4>
             <ul>
-              <li><a onClick={() => scrollTo('why-us')}>About Us</a></li>
-              <li><a onClick={() => scrollTo('contact')}>Contact</a></li>
-              <li><a href="#">Careers</a></li>
-              <li><a href="#">Blog</a></li>
+              <li><button onClick={() => scrollTo('why-us')}>About Us</button></li>
+              <li><button onClick={() => scrollTo('contact')}>Contact</button></li>
+              <li><button onClick={() => scrollTo('why-us')}>Careers</button></li>
+              <li><button onClick={() => scrollTo('why-us')}>Blog</button></li>
             </ul>
           </div>
         </div>
@@ -435,8 +435,8 @@ function Footer() {
         <div className="footer-bottom">
           <p>&copy; 2026 AmpZun. All rights reserved.</p>
           <div className="footer-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            <button onClick={() => scrollTo('why-us')}>Privacy Policy</button>
+            <button onClick={() => scrollTo('why-us')}>Terms of Service</button>
           </div>
         </div>
       </div>

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.165f46a5.css",
+    "main.js": "/static/js/main.5002bda4.js",
+    "static/js/453.7375a736.chunk.js": "/static/js/453.7375a736.chunk.js",
+    "static/media/logo.png": "/static/media/logo.3875b7a63c64315fbe3c.png",
+    "static/media/tubular.png": "/static/media/tubular.a89a1d1895360bc25aca.png",
+    "static/media/1212-UTL-Taqnia-Home-Inverter.jpg": "/static/media/1212-UTL-Taqnia-Home-Inverter.e001d625af32caa4e872.jpg",
+    "static/media/waterheater.jpeg": "/static/media/waterheater.5a379113407166fc960b.jpeg",
+    "static/media/ULIBES-12.8V100AH-LP100-WM.png": "/static/media/ULIBES-12.8V100AH-LP100-WM.fce891d2305b092fa693.png",
+    "static/media/header-1.webp": "/static/media/header-1.c0b1fd821946230a9775.webp",
+    "index.html": "/index.html",
+    "main.165f46a5.css.map": "/static/css/main.165f46a5.css.map",
+    "main.5002bda4.js.map": "/static/js/main.5002bda4.js.map",
+    "453.7375a736.chunk.js.map": "/static/js/453.7375a736.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.165f46a5.css",
+    "static/js/main.5002bda4.js"
+  ]
+}

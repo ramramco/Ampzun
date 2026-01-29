@@ -148,6 +148,9 @@ img {
   display: flex;
   align-items: center;
   gap: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
 .logo-icon {
@@ -187,18 +190,25 @@ img {
   list-style: none;
 }
 
-.nav-links a {
+.nav-links a,
+.nav-links button {
   color: var(--text-secondary);
   font-weight: 500;
   position: relative;
   cursor: pointer;
+  background: none;
+  border: none;
+  font-size: inherit;
+  font-family: inherit;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links button:hover {
   color: var(--text-primary);
 }
 
-.nav-links a::after {
+.nav-links a::after,
+.nav-links button::after {
   content: '';
   position: absolute;
   bottom: -5px;
@@ -209,7 +219,8 @@ img {
   transition: var(--transition-normal);
 }
 
-.nav-links a:hover::after {
+.nav-links a:hover::after,
+.nav-links button:hover::after {
   width: 100%;
 }
 
@@ -1151,13 +1162,20 @@ img {
   gap: 12px;
 }
 
-.footer-column a {
+.footer-column a,
+.footer-column button {
   color: var(--text-secondary);
   font-size: 0.95rem;
   cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  padding: 0;
+  text-align: left;
 }
 
-.footer-column a:hover {
+.footer-column a:hover,
+.footer-column button:hover {
   color: var(--accent-purple);
 }
 
@@ -1178,13 +1196,19 @@ img {
   gap: 30px;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links button {
   color: var(--text-muted);
   font-size: 0.9rem;
   cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  padding: 0;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-links button:hover {
   color: var(--text-primary);
 }
 
